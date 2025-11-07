@@ -55,7 +55,7 @@ AI Market Analyst enables intelligent Q&A, market summaries, and structured data
 ### Step 1: Clone and Navigate to Project
 
 ```bash
-cd /
+cd /AI-Market-Analyst-Agent
 ```
 
 ### Step 2: Create Virtual Environment
