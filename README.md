@@ -1,6 +1,6 @@
-# AI Market Analyst - RAG-Based Market Research System
+# AI Market Analyst 
 
-A Retrieval-Augmented Generation (RAG) system that enables intelligent Q&A, market summaries, and structured data extraction from market research documents using Gemini 2.5 Flash/Pro, Pinecone vector database, and Sentence Transformers.
+AI Market Analyst enables intelligent Q&A, market summaries, and structured data extraction from market research documents using Gemini 2.5 Flash/Pro, Pinecone vector database, and Sentence Transformers.
 
 ## Table of Contents
 
